@@ -1,0 +1,16 @@
+# Üç sınıflı (normal / offensive / hatespeech) BERT; HateXplain makalesindeki kurulumla karşılaştırma için.
+name: bert_3class
+data:
+  label_scheme: three_class
+  max_length: 128
+model:
+  name_or_path: bert-base-uncased
+train:
+  output_dir: outputs/bert_3class
+  epochs: 4
+  learning_rate: 2.0e-5
+  batch_size: 16
+  warmup_steps: 300
+  early_stopping_patience: 2
+  class_weights: true
+  seed: 42
