@@ -1,0 +1,17 @@
+# Damıtmasız DistilBERT: bilgi damıtmanın katkısını ölçmek için kontrol deneyi.
+name: distilbert_baseline
+data:
+  label_scheme: binary
+  max_length: 128
+model:
+  name_or_path: distilbert-base-uncased
+train:
+  output_dir: outputs/distilbert_baseline
+  epochs: 6
+  learning_rate: 3.0e-5
+  batch_size: 16
+  warmup_steps: 300
+  scheduler: cosine
+  weight_decay: 0.01
+  early_stopping_patience: 2
+  seed: 42
