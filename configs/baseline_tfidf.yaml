@@ -1,0 +1,7 @@
+# TF-IDF + lojistik regresyon (GPU gerektirmez). C, val macro F1 ile seçilir.
+name: tfidf_logreg
+data:
+  label_scheme: binary
+train:
+  output_dir: outputs/tfidf_logreg
+  seed: 42

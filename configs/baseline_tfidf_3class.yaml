@@ -1,0 +1,6 @@
+name: tfidf_logreg_3class
+data:
+  label_scheme: three_class
+train:
+  output_dir: outputs/tfidf_logreg_3class
+  seed: 42
